@@ -1,0 +1,42 @@
+<header class="header">
+    Productos
+</header> <br>
+
+<!--<a class="a" *ngIf="role != 'cliente' && role !='Admin'" href="pedido/pedidoconproducto">Pedidos</a> <br> <br> -->
+
+<!--<a class="a" *ngIf="role != 'alquilador' && role !='cliente'" href="cliente/index"> Clientes </a> <br> <br>
+<a  class="a" *ngIf="role != 'alquilador' && role !='cliente'" href="alquilador/index"> Alquiladores </a> <br> <br> -->
+
+<button *ngIf="role !='cliente'  && role != 'Admin'" > <a  href="/producto/create">Agregar producto</a> </button>
+
+
+<section>
+    <!--<p><a href="producto/create">Agregar Producto</a> </p> <br> -->
+    <table border="1"> 
+        <thead>
+            <tr>
+                <th>Id</th>
+                <th>Nombre</th>
+                <th>Marca</th>
+                <th>Caracteristicas</th>
+                <th>Precio</th>
+                <th>Estado</th>
+                <th *ngIf="role !== 'cliente' && role !== 'admin'" >Acciones</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr *ngFor="let Producto of lista"> <!-- se tienen que importar el  CommonModule en el index.componet.ts para el *ngFor-->
+                <td>{{ Producto.id }}</td>
+                <td>{{ Producto.nombre }}</td>
+                <td>{{ Producto.marca }}</td>
+                <td>{{ Producto.caracteristicas }}</td>
+                <td>{{ Producto.precio }}</td>
+                <td>{{ Producto.estado }}</td>
+                <td *ngIf="role !== 'cliente' && role !== 'admin'"> 
+                    <button class="button" type="button"  (click)="eliminarProducto(Producto.id)">Eliminar</button> <br>
+                    <button *ngIf="role == 'alquilador' && Producto.estado=='no disponible'" class="button" type="button"  (click)="cambiarEstado(Producto.id)">Liberar</button>
+                </td>
+            </tr>
+        </tbody>
+    </table> <br>
+</section>

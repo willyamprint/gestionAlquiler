@@ -1,0 +1,35 @@
+
+<div>
+    Id:{{pedido?.id}}  Pago:{{pedido?.metodo_de_pago}}
+</div>
+<div>
+    <button  *ngIf="!this.pedido?.finalizado"> <a href="/pedido/addProducto/{{pedido?.id}}">Agrega Producto</a> </button>
+</div>
+<table border="1">
+    <thead>
+        <tr>
+            <th>Nombre</th>
+            <th>Precio</th>
+            <th>Marca</th>
+            <th  *ngIf="!this.pedido?.finalizado">Acciones</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr *ngFor="let producto of pedido?.productos" >
+            <td>
+                {{producto.nombre}}
+            </td>
+            <td>
+                {{producto.precio}}
+            </td>
+            <td>
+                {{producto.marca}}
+            </td>
+            <td *ngIf="!this.pedido?.finalizado">
+                <button  type="button" (click)="eliminar(producto.id)">Eliminar</button>
+            </td>
+        </tr>
+    </tbody>
+</table>
+
+<button  *ngIf="!this.pedido?.finalizado" type="button" (click)="finalizar(pedido?.id)">Finalizar</button>

@@ -1,0 +1,9 @@
+<div class="menu">
+<a *ngIf= "role != 'Admin' && role != 'alquilador'  && role != 'cliente' " href="home/body">Home</a> <span *ngIf= "role != null "> | </span> 
+<a *ngIf= "role != null" href='producto/index'> Productos </a> <span *ngIf= "role != null"> | </span> 
+<a *ngIf= "token != null && role =='Admin'" href="cliente/index">Clientes </a> <span *ngIf= "token != null && role =='Admin'"> | </span>
+<a *ngIf= "token != null && role =='Admin'" href="alquilador/index">Alquiladores</a> <span *ngIf= "token != null && role =='Admin'"> | </span>
+<a *ngIf= "role !=null && role =='alquilador'" href="pedido/pedidoconproducto">Pedidos </a> <span *ngIf= "role !=null && role =='alquilador'"> | </span>
+<a *ngIf= "role !='alquilador' && role !='Admin' && token != null" href="pedido/index">Pedidos </a> <span *ngIf="token != null && role !='Admin' && role !='alquilador' "> | </span>
+<button *ngIf="token!=null" type="button" (click)="logout()"> cerrar sesión </button>
+</div>

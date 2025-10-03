@@ -1,0 +1,33 @@
+<div *ngIf="productos && productos.length > 0; else noProductos">
+    <h1 class="h1">Pedidos de Productos</h1>
+    <div *ngFor="let producto of productos" class="producto">
+    <h2>{{ producto.nombre }} - {{ producto.marca }}</h2>
+    <p>Características: {{ producto.caracteristicas }}</p>
+    <p>Precio: {{ producto.precio | currency }}</p>
+    <p>Estado: {{ producto.estado }}</p>
+
+      <div *ngIf="producto.pedidos && producto.pedidos.length > 0; else sinPedidos">
+        <h3>Pedidos Asociados:</h3>
+        <ul>
+          <li *ngFor="let pedido of producto.pedidos">
+            <p>Pedido ID: {{ pedido.id }}</p>
+            <p>Fecha de Entrega: {{ pedido.fecha_entrega }}</p>
+            <p>Fecha de Devolución: {{ pedido.fecha_devolucion }}</p>
+            <p>Método de Pago: {{ pedido.metodo_de_pago }}</p>
+            <p>Finalizado: {{ pedido.finalizado ? 'Sí' : 'No' }}</p>
+            <h4>Cliente:</h4>
+            <p>Nombre: {{ pedido.clientes.nombre }}</p>
+            <p>Teléfono: {{ pedido.clientes.telefono }}</p>
+            <p>Dirección: {{ pedido.clientes.direccion }}</p>
+            <p>Email: {{ pedido.clientes.user.email }}</p>
+        </li>
+        </ul>
+    </div>
+    <ng-template #sinPedidos>
+        <p>Este producto no tiene pedidos asociados.</p>
+    </ng-template>
+    </div>
+</div>
+<ng-template #noProductos>
+    <p>No hay productos disponibles para este alquilador.</p>
+</ng-template>

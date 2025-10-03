@@ -1,0 +1,73 @@
+/* Estilo general del body */
+body {
+    background-color: #ffffff; /* Fondo negro */
+    color: #fff; /* Texto blanco */
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    padding: 20px;
+}
+
+/* Estilo del encabezado */
+p {
+    font-size: 24px;
+    text-align: center;
+    margin-bottom: 20px;
+    color: #010000;
+}
+
+/* Estilo del formulario */
+form {
+    background-color: #d2d2d2; /* Fondo gris oscuro */
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(255, 255, 255, 0.2);
+    max-width: 600px;
+    width: 100%;
+}
+
+/* Estilo de los inputs */
+form input {
+    background-color: #ffffff; /* Fondo de los inputs */
+    color: #000000; /* Texto blanco */
+    border: 1px solid #444; /* Borde gris oscuro */
+    padding: 10px;
+    margin-bottom: 15px;
+    border-radius: 5px;
+    width: calc(100% - 10px); /* Ajuste para compensar el padding */
+    font-size: 14px;
+    box-sizing: border-box;
+}
+
+/* Efecto hover en los inputs */
+form input:focus {
+    outline: none;
+    border-color: #000000; /* Verde brillante */
+}
+
+/* Estilo del botón */
+form button {
+    background-color: #000000; /* Verde brillante */
+    color: #ffffff; /* Texto negro */
+    border: none;
+    padding: 12px 20px;
+    font-size: 16px;
+    font-weight: bold;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+    width: 100%;
+}
+
+/* Efectos del botón */
+form button:hover {
+    background-color: #7c94f5; /* Verde más oscuro */
+    transform: scale(1.05); /* Ampliación al pasar el cursor */
+}
+
+form button:active {
+    transform: scale(0.95); /* Reducción al hacer clic */
+}

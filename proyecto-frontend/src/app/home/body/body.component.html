@@ -1,0 +1,17 @@
+
+<p class="site-name">ElectroAlquila</p>
+
+
+<!-- definimos el formGroup, que es loginForm, cuando hagamos submit llamamos al metodo login-->
+<form class="form" [formGroup]="loginForm" (ngSubmit)="login()">
+
+    <input class="input" formControlName="email" type="email" placeholder="email" required/> <!--definimos los imputs-->
+
+    <input class="input" formControlName="password" type="password" placeholder="password" required/>
+
+    <button class="button" type="submit"> Iniciar sesión  </button>  <!--creamos un boton del tipo submit para hacer login-->
+</form>
+
+<p class="p">¿No tienes cuenta?  <a class="a" href="home/registrar">¡agrega una!</a></p>
+
+

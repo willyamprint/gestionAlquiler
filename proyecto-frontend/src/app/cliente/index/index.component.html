@@ -1,0 +1,25 @@
+<p> Clientes </p>
+<table border="1">
+    <thead>
+        <tr>
+            <th>id</th>
+            <th>nombre</th>
+            <th>telefono</th>
+            <th>direccion</th>
+            <th> Acciones </th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr *ngFor="let Cliente of listaClientes"> <!--llamamos a la data de la lista que establecimos en el servicio de cliente-->
+            <td>{{Cliente.id}}</td>
+            <td>{{Cliente.nombre}}</td>
+            <td>{{Cliente.telefono}}</td>
+            <td>{{Cliente.direccion}}</td>
+            <td> 
+                <button type="button" (click)="eliminarCliente(Cliente.id)">Eliminar</button>
+
+            </td>
+        </tr>
+
+    </tbody>
+</table>

@@ -1,0 +1,81 @@
+/* Estilo general para el contenedor */
+body {
+    background-color: #000; /* Fondo negro */
+    color: #fff; /* Texto blanco */
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* Encabezado */
+p {
+    font-size: 25px;
+    font-weight: bold;
+    text-align: center;
+    margin-bottom: 20px;
+    color: #000000;
+}
+
+/* Estilo para la tabla */
+table {
+    width: 100%; /* Ancho reducido para mejor apariencia */
+    margin-top: 20px;
+    border-collapse: collapse;
+    background-color: #333; /* Fondo oscuro */
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 4px 6px rgba(255, 255, 255, 0.2);
+}
+
+/* Cabecera de la tabla */
+th {
+    background-color: #444; /* Fondo gris oscuro para encabezados */
+    color: #fff; /* Texto blanco */
+    padding: 12px 16px;
+    text-align: left;
+    font-weight: bold;
+}
+
+/* Celdas de la tabla */
+td {
+    background-color: #222; /* Fondo más oscuro para celdas */
+    color: #fff; /* Texto blanco */
+    padding: 12px 16px;
+    text-align: left;
+    border-bottom: 1px solid #444; /* Línea divisoria suave */
+}
+
+/* Filas al pasar el cursor */
+tr:hover td {
+    background-color: #333; /* Color más claro al hacer hover */
+}
+
+/* Botón dentro de la tabla */
+button {
+    background-color: #000000; /* Fondo negro */
+    color: #fff; /* Texto blanco */
+    border: none;
+    padding: 8px 16px;
+    font-size: 14px;
+    font-weight: bold;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+button:hover {
+    background-color: #e2005d; /* Rosa intenso al pasar el cursor */
+    transform: scale(1.05); /* Ampliación ligera */
+}
+
+button:active {
+    transform: scale(0.95); /* Contracción al hacer clic */
+}
+
+/* Espaciado entre filas */
+tr {
+    margin-bottom: 10px;
+}

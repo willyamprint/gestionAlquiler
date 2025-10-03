@@ -1,0 +1,14 @@
+<p>Agrega un producto</p>
+
+<body>
+    <!-- creamos un formulario el cual lo asociamos con un formGroup, el cual definimos en el create.component.ts-->
+
+    <form [formGroup]="productoForm" (ngSubmit)="agregarProducto()">     <!-- le asignamos un evento, al realizar submit van a llamar a la metodo de agregar curso el cual esta definido en el create.componet.ts -->
+        <!-- creamos los inputs y le asignamos el nombre con el atributo formControlName para que nos asocie los campos-->
+        <input type="text" formControlName="nombre" id="nombre" placeholder="Nombre">
+        <input type="text" formControlName="marca" id="marca" placeholder="Marca">
+        <input type="text" formControlName="caracteristicas" id="caracteristicas" placeholder="Caracteristicas">
+        <input type="number" formControlName="precio" id="precio" placeholder="Precio">
+        <button type="submit"> Crear </button> <!--agregamos un boton tipo submit para enviar la informacion y que nos regrese-->
+    </form>
+</body>

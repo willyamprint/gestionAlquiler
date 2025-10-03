@@ -1,0 +1,89 @@
+/* Contenedor principal */
+body {
+    background-color: #000; /* Fondo negro */
+    color: #fff; /* Texto blanco */
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 20px;
+}
+
+.h1 {  color: #000000; /* Verde brillante */
+    margin-bottom: 10px;
+    text-align: center;
+
+}
+
+/* Títulos principales */
+h2, h3, h4 {
+    color: #00f55a; /* Verde brillante */
+    margin-bottom: 10px;
+    text-align: center;
+}
+
+/* Contenedor de producto */
+.producto {
+    background-color: #222; /* Fondo oscuro */
+    border: 1px solid #444; /* Borde gris oscuro */
+    border-radius: 8px;
+    margin-bottom: 20px;
+    padding: 20px;
+    box-shadow: 0 4px 6px rgba(255, 255, 255, 0.2); /* Sombra suave */
+}
+
+/* Detalles del producto */
+.producto h2 {
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+.producto p {
+    margin: 5px 0;
+}
+
+/* Lista de pedidos */
+ul {
+    list-style-type: none; /* Sin viñetas */
+    padding: 0;
+}
+
+ul li {
+    background-color: #333; /* Fondo gris oscuro */
+    border: 1px solid #555; /* Borde gris más claro */
+    border-radius: 5px;
+    padding: 15px;
+    margin-bottom: 10px;
+}
+
+/* Información del cliente */
+h4 {
+    margin-top: 15px;
+    font-size: 18px;
+    color: #fff;
+}
+
+ul li p {
+    margin: 5px 0;
+    font-size: 14px;
+    color: #bbb; /* Texto gris claro */
+}
+
+/* Mensaje de no hay productos */
+p {
+    text-align: center;
+    font-size: 18px;
+    color: #fff;
+    margin-top: 20px;
+}
+
+/* Mensaje de sin pedidos */
+p:last-child {
+    color: #e2005d; /* Rosa brillante */
+    font-style: italic;
+}
+
+/* Efecto hover en productos */
+.producto:hover {
+    background-color: #333; /* Fondo más claro al pasar el cursor */
+    transform: scale(1.02); /* Ligero aumento */
+    transition: background-color 0.3s ease, transform 0.3s ease;
+}

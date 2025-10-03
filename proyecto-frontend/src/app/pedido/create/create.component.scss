@@ -1,0 +1,79 @@
+/* Estilo general del body */
+body {
+    background-color: #fffefe; /* Fondo gris oscuro */
+    color: #000000; /* Texto blanco */
+    font-family: 'Arial', sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    padding: 0;
+}
+
+/* Estilo del formulario */
+form {
+    background-color: #e1d2d2; /* Fondo ligeramente más claro */
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3); /* Sombra para darle profundidad */
+    max-width: 360px;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 15px; /* Espaciado entre elementos */
+}
+
+/* Estilo de los inputs */
+form input {
+    background-color: #ffffff; /* Fondo gris medio */
+    color: #0a0000; /* Texto blanco */
+    border: none;
+    padding: 12px;
+    border-radius: 5px;
+    font-size: 14px;
+    box-shadow: inset 0 1px 3px rgba(252, 250, 250, 0.2); /* Sombra interna sutil */
+    transition: background-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Efecto hover y focus en los inputs */
+form input:hover,
+form input:focus {
+    background-color: #ffffff; /* Fondo más claro al interactuar */
+    outline: none;
+    box-shadow: 0 0 0 2px #07a2e4; /* Borde verde suave */
+}
+
+/* Estilo del botón */
+form button {
+    background-color: #000000; /* Verde suave */
+    color: #ffffff; /* Texto negro */
+    border: none;
+    padding: 12px;
+    font-size: 16px;
+    font-weight: bold;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+/* Efectos del botón */
+form button:hover {
+    background-color: #0879f1; /* Verde más intenso */
+    transform: scale(1.02); /* Ligera ampliación */
+}
+
+form button:active {
+    transform: scale(0.98); /* Reducción al hacer clic */
+}
+
+/* Estilo para un formulario más limpio */
+form input::placeholder {
+    color: #bbbbbb; /* Color suave para los placeholders */
+    font-size: 14px;
+}
+
+form button:disabled {
+    background-color: #ffffff; /* Botón gris para estados deshabilitados */
+    cursor: not-allowed;
+}

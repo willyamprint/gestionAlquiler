@@ -1,0 +1,26 @@
+
+<p> Pedidos </p>
+<button *ngIf="role !='alquilador'"> <a href="/pedido/create">Agregar pedido</a> </button>
+<table border="1">
+    <thead>
+        <tr>
+            <th>Id</th>
+            <th>Fecha de entrega</th>
+            <th>Fecha de devolucion</th>
+            <th>Metodo de pago</th>
+            <th>Acciones</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr *ngFor="let pedido of listaPedidos"> <!--llamamos a la data de la lista que establecimos en el servicio de pedido-->
+            <td>{{pedido.id}}</td>
+            <td>{{pedido.fecha_entrega}}</td>
+            <td>{{pedido.fecha_devolucion}}</td>
+            <td>{{pedido.metodo_de_pago}}</td>
+            <td *ngIf="role != 'alquilador'"> 
+                <button type="button" (click)="verPedido(pedido.id)">Ver</button>
+                <button type="button" (click)="eliminarPedido(pedido.id)">Eliminar</button>
+            </td>
+        </tr>
+    </tbody>
+</table>

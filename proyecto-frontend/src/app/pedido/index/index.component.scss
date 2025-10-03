@@ -1,0 +1,106 @@
+/* Contenedor principal */
+body {
+    background-color: #000; /* Fondo negro */
+    color: #fff; /* Texto blanco */
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 20px;
+}
+
+/* Títulos */
+p {
+    font-size: 24px;
+    color: #000000; /* Verde brillante */
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+/* Botón de agregar pedido */
+button a {
+    display: inline-block;
+    background-color: #000000; /* Rosa brillante */
+    color: #fff; /* Texto blanco */
+    text-decoration: none;
+    padding: 10px 20px;
+    font-size: 14px;
+    font-weight: bold;
+    border-radius: 5px;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+button a:hover {
+    background-color: #8181ff; /* Rosa más claro */
+    transform: scale(1.05);
+}
+
+button {
+    border: none;
+    background: none;
+    margin: 10px 0;
+}
+
+/* Tabla de pedidos */
+table {
+    width: 100%;
+    margin-top: 20px;
+    border-collapse: collapse;
+    background-color: #222; /* Fondo oscuro */
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(255, 255, 255, 0.2);
+    overflow: hidden;
+}
+
+th, td {
+    padding: 12px 15px;
+    text-align: left;
+    border-bottom: 1px solid #444; /* Línea divisoria */
+}
+
+th {
+    background-color: #333; /* Fondo gris oscuro */
+    color: #fff; /* Texto blanco */
+    font-size: 16px;
+    font-weight: bold;
+}
+
+td {
+    background-color: #222; /* Fondo gris oscuro */
+    color: #ddd; /* Texto gris claro */
+}
+
+tr:hover {
+    background-color: #333; /* Cambio de fondo al pasar el cursor */
+    transition: background-color 0.3s ease;
+}
+
+/* Botones en las acciones */
+td button {
+    background-color: #000000; /* Verde brillante */
+    color: #ffffff; /* Texto negro */
+    border: none;
+    padding: 8px 12px;
+    font-size: 14px;
+    border-radius: 5px;
+    margin-right: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+td button:hover {
+    background-color: #1eb7dd; /* Verde más oscuro */
+    transform: scale(1.05);
+}
+
+td button:active {
+    transform: scale(0.95); /* Efecto al hacer clic */
+}
+
+/* Estilo para el botón de ver */
+td button:nth-child(2) {
+    background-color: #d62b0d; /* Azul brillante */
+    color: #fff;
+}
+
+td button:nth-child(2):hover {
+    background-color: #005f7a; /* Azul más oscuro */
+}

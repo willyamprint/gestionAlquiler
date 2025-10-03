@@ -1,0 +1,24 @@
+<p> Alquiladores </p>
+
+<table border="1">
+    <thead>
+        <tr>
+            <th>id</th>
+            <th>nombre</th>
+            <th>telefono</th>
+            <th> Acciones </th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr *ngFor="let Alquiladores of listaAlquiladores"> <!--llamamos a la data de la lista que establecimos en el servicio de alquilador-->
+            <td>{{Alquiladores.id}}</td>
+            <td>{{Alquiladores.nombre}}</td>
+            <td>{{Alquiladores.telefono}}</td>
+            <td> 
+                <button type="button" (click)="eliminarAlquilador(Alquiladores.id)">Eliminar</button>
+
+            </td>
+        </tr>
+
+    </tbody>
+</table>

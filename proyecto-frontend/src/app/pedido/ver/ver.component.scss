@@ -1,0 +1,131 @@
+/* Estilo general del contenedor */
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+/* Estilo para los textos */
+h1, h2, p {
+    font-family: Arial, sans-serif;
+    color: #ffffff;
+    text-align: center;
+}
+
+/* Estilo general de los botones */
+button {
+    background-color: #000000; /* Morado brillante */
+    color: #ffffff; /* Texto oscuro para contraste */
+    border: none;
+    padding: 10px 20px;
+    font-size: 14px;
+    font-weight: bold;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+    margin: 10px 0;
+}
+
+button:hover {
+    background-color: #b40909; /* Morado más oscuro */
+    transform: scale(1.1); /* Ligera ampliación */
+}
+
+button:active {
+    transform: scale(0.95); /* Efecto al hacer clic */
+}
+
+/* Estilo para las tablas */
+table {
+    width: 100%;
+    margin-top: 20px;
+    border-collapse: collapse;
+    background-color: #f4f4f4; /* Fondo gris claro */
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    border-radius: 8px;
+}
+
+th, td {
+    padding: 12px;
+    text-align: left;
+    border: 1px solid #ccc; /* Borde gris */
+}
+
+th {
+    background-color: #333; /* Fondo oscuro para cabecera */
+    color: #fff; /* Texto blanco */
+}
+
+td {
+    background-color: #fff; /* Fondo blanco para celdas */
+    color: #000; /* Texto negro */
+}
+
+tr:hover {
+    background-color: #e0e0e0; /* Cambio de fondo al pasar el cursor */
+}
+
+/* Estilo para los enlaces */
+a {
+    color: #ffffff; /* Color negro */
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: bold;
+    transition: color 0.3s ease;
+}
+
+a:hover {
+    color: #ffffff; /* Morado brillante */
+}
+
+/* Estilo del menú */
+.menu {
+    background-color: #ffffff; /* Fondo blanco */
+    padding: 10px 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px; /* Espaciado entre los elementos */
+    border-radius: 8px; /* Bordes redondeados */
+}
+
+.menu a {
+    color: #000000; /* Color negro */
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: bold;
+    transition: color 0.3s ease, transform 0.2s ease;
+}
+
+.menu a:hover {
+    color: #6200ee; /* Morado brillante */
+    transform: translateY(-3px); /* Movimiento sutil */
+}
+
+/* Separadores entre elementos */
+.menu span {
+    color: #888; /* Gris tenue */
+    font-size: 16px;
+}
+
+/* Estilo para los botones dentro del menú */
+.menu button {
+    background-color: #bb86fc; /* Morado brillante */
+    color: #121212; /* Texto oscuro para contraste */
+    border: none;
+    padding: 8px 15px;
+    font-size: 14px;
+    font-weight: bold;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.menu button:hover {
+    background-color: #5a2ec1; /* Morado más oscuro */
+    transform: scale(1.1); /* Ligera ampliación */
+}
+
+.menu button:active {
+    transform: scale(0.95); /* Efecto al hacer clic */
+}

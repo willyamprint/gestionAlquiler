@@ -1,0 +1,16 @@
+<body>
+    <form [formGroup]="pedidoForm" (ngSubmit)="addPedido()">
+        <p>fecha de entrega </p>
+        <input type="date" formControlName="fecha_entrega" id="fecha_entrega" placeholder="fecha entrega">
+        <p>fecha de devolucion </p>
+        <input type="date" formControlName="fecha_devolucion" id="fecha_devolucion" placeholder="fecha devolucion">
+        <select formControlName="metodo_de_pago" id="metodo_de_pago" required>
+            <option value="" disabled selected>Seleccione metodo de pago </option>
+            <option value="efectivo">efectivo</option>
+            <option value="tarjeta">tarjeta</option>
+            </select>
+       <!--<input type="text" formControlName="metodo_de_pago" id="metodo_de_pago" placeholder="metodo pago"> -->
+        <button type="submit">Agregar Pedido</button>
+
+    </form>
+</body>

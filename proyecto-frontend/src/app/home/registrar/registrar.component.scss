@@ -1,0 +1,63 @@
+/* Contenedor del formulario */
+form {
+    background-color: #f3ebeb; /* Fondo claro */
+    padding: 20px;
+    border-radius: 10px; /* Bordes redondeados */
+    max-width: 400px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 15px; /* Espaciado entre elementos */
+    align-items: center; /* Alineación centrada de los campos */
+}
+
+/* Estilo de los campos de entrada */
+form input {
+    background-color: #ffffff; /* Fondo blanco para campos */
+    color: #000000; /* Texto oscuro */
+    border: 1px solid #bb86fc; /* Borde morado */
+    border-radius: 5px;
+    padding: 10px;
+    font-size: 14px;
+    width: 100%; /* Asegura que los campos ocupen todo el ancho disponible */
+    max-width: 100%; /* Evita que los campos se salgan del contenedor */
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Estilo cuando los campos tienen el foco */
+form input:focus {
+    border-color: #6200ee; /* Morado más intenso */
+    box-shadow: 0 0 5px #6200ee; /* Efecto de enfoque */
+    outline: none; /* Sin borde adicional */
+}
+
+/* Botón de registro */
+form button {
+    background-color: #000000; /* Fondo oscuro */
+    color: #ffffff; /* Texto claro */
+    border: none;
+    padding: 12px;
+    font-size: 16px;
+    font-weight: bold;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+    width: 100%; /* Asegura que el botón tenga el mismo ancho que los campos */
+}
+
+/* Efecto hover del botón */
+form button:hover {
+    background-color: #3700b3; /* Morado más oscuro */
+    transform: scale(1.05); /* Ligera ampliación */
+}
+
+/* Efecto activo del botón */
+form button:active {
+    transform: scale(0.95); /* Efecto al hacer clic */
+}
+
+/* Placeholder estilizado */
+form input::placeholder {
+    color: #888; /* Color gris tenue */
+    font-style: italic;
+}

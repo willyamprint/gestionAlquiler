@@ -1,0 +1,130 @@
+/* Estilo general */
+body {
+    background-color: #000; /* Fondo negro */
+    color: #ffffff; /* Texto blanco */
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+/* Estilo del encabezado */
+header {
+    background-color: #222; /* Fondo gris oscuro */
+    padding: 15px;
+    text-align: center;
+    color: #fff;
+    font-size: 24px;
+}
+
+/* Estilo para los enlaces */
+a {
+    color: #000000; /* Blanco */
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: bold;
+    display: block;
+    margin-bottom: 10px;
+    transition: color 0.3s ease;
+}
+
+a:hover {
+    color: #000000; /* Rosa brillante al pasar el cursor */
+}
+
+/* Estilo para el botón */
+button {
+    background-color: #000000; /* Rosa brillante */
+    color: #ffffff; /* Texto negro */
+    border: none;
+    padding: 10px 20px;
+    font-size: 14px;
+    font-weight: bold;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+    margin-top: 10px;
+}
+
+button:hover {
+    background-color: #e2005d; /* Rosa más oscuro */
+    transform: scale(1.05); /* Ligera ampliación */
+}
+
+button:active {
+    transform: scale(0.95); /* Efecto al hacer clic */
+}
+
+/* Estilo para la tabla */
+table {
+    width: 100%;
+    margin-top: 20px;
+    border-collapse: collapse;
+    background-color: #ffc9c9; /* Fondo gris oscuro */
+    box-shadow: 0 4px 6px rgba(255, 255, 255, 0.5);
+    border-radius: 8px;
+}
+
+th, td {
+    padding: 12px;
+    text-align: left;
+    border: 1px solid #444; /* Borde gris oscuro */
+}
+
+th {
+    background-color: #333; /* Fondo gris oscuro para cabecera */
+    color: #fff; /* Texto blanco */
+}
+
+td {
+    background-color: #222; /* Fondo gris oscuro para celdas */
+    color: #fff; /* Texto blanco */
+}
+
+tr:hover {
+    background-color: #333; /* Cambio de fondo al pasar el cursor */
+}
+
+/* Estilo para los enlaces dentro de los botones */
+button a {
+    color: #ffffff;
+    text-decoration: none;
+}
+
+button a:hover {
+    color: #fff;
+}
+
+/* Estilo para los enlaces como opciones de menú */
+.a {
+    color: #fff; /* Texto blanco */
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: bold;
+    padding: 12px 24px;
+    margin: 10px 0;
+    display: block;
+    width: 250px;
+    text-align: center;
+    background-color: #333; /* Fondo gris oscuro */
+    border-radius: 5px;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+    box-sizing: border-box; /* Asegura que el padding no afecte el ancho total */
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* Efecto de hover para resaltar la opción */
+.a:hover {
+    background-color: #0082fb; /* Verde brillante */
+    transform: scale(1.05); /* Ligera ampliación */
+}
+
+/* Efecto de clic (activo) */
+.a:active {
+    transform: scale(0.95); /* Efecto de contracción al hacer clic */
+}
+
+/* Espaciado entre los enlaces */
+.a + .a {
+    margin-top: 15px;
+}

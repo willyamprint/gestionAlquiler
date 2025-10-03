@@ -1,0 +1,52 @@
+/* Estilo general del menú */
+.menu {
+    background-color: #ffffff; /* Fondo oscuro */
+    padding: 10px 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px; /* Espaciado entre los elementos */
+    border-radius: 8px; /* Bordes redondeados */
+}
+
+/* Estilo para los enlaces del menú */
+.menu a {
+    color: #000000; /* Morado brillante */
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: bold;
+    transition: color 0.3s ease, transform 0.2s ease;
+}
+
+.menu a:hover {
+    color: #6200ee; /* Morado más intenso al pasar el mouse */
+    transform: translateY(-3px); /* Movimiento sutil */
+}
+
+/* Separadores entre elementos */
+.menu span {
+    color: #888; /* Gris tenue */
+    font-size: 16px;
+}
+
+/* Botón del menú */
+.menu button {
+    background-color: #bb86fc; /* Morado brillante */
+    color: #121212; /* Texto oscuro para contraste */
+    border: none;
+    padding: 8px 15px;
+    font-size: 14px;
+    font-weight: bold;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.menu button:hover {
+    background-color: #5a2ec1; /* Morado más oscuro */
+    transform: scale(1.1); /* Ligera ampliación */
+}
+
+.menu button:active {
+    transform: scale(0.95); /* Efecto al hacer clic */
+}
